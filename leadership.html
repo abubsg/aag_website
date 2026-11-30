@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leadership | Association of ABU Geoscientists (AAG)</title>
+  <meta name="description" content="Meet the newly inaugurated Board of Trustees and Executive Committee of the Association of ABU Geoscientists (AAG).">
+  <meta property="og:title" content="Leadership | Association of ABU Geoscientists">
+  <meta property="og:description" content="Board of Trustees and Executive Committee steering AAG’s mission.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/optimized/inaug-hero-group.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/optimized/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/optimized/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="leadership">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="assets/images/optimized/aag-logo-green.png" alt="Association of ABU Geoscientists crest" width="44" height="44">
+        <span class="brand__text">
+          <span class="brand__abbr">AAG</span>
+          <span class="brand__name">ABU Geoscientists</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects &amp; Events</a></li>
+          <li><a href="impact.html">Our Impact</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="leadership.html" aria-current="page">Leadership</a></li>
+          <li><a class="nav-cta" href="contact.html">Join Us</a></li>
+        </ul>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="Open navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="nav-drawer" class="nav-drawer" aria-hidden="true">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects &amp; Events</a>
+      <a href="impact.html">Our Impact</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="leadership.html" aria-current="page">Leadership</a>
+      <a class="nav-drawer__cta" href="contact.html">Join Us</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <svg class="page-hero__contours" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20 100 C360 20 680 200 1040 80 C1240 20 1380 120 1480 80" fill="none" stroke="#F7F3EB" stroke-width="1.2"/>
+        <path d="M-20 190 C360 110 680 290 1040 170 C1240 110 1380 210 1480 170" fill="none" stroke="#E39B7E" stroke-width="1"/>
+      </svg>
+      <div class="container page-hero__inner">
+        <span class="eyebrow">Governance &amp; Stewardship</span>
+        <h1>Leadership</h1>
+        <p>Guided by our newly inaugurated Board of Trustees and Executive Committee.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!--
+          TO ADD PORTRAITS:
+          1. Save portrait photos inside /assets/images/board/
+          2. Add the relative path in /js/data.js (e.g. photo: "assets/images/board/al-amin.jpg")
+        -->
+        <div class="tabs" role="tablist" aria-label="Leadership sections">
+          <button id="tab-board" class="tab-btn" type="button" role="tab" aria-selected="true" aria-controls="board">Board of Trustees</button>
+          <button id="tab-excos" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="excos">Executive Committee (Excos)</button>
+        </div>
+
+        <section id="board" class="tab-panel" role="tabpanel" aria-labelledby="tab-board">
+          <div class="section-header">
+            <span class="eyebrow">Board of Trustees</span>
+            <h2 class="section-title">Stewardship &amp; Governance</h2>
+            <p id="board-intro" class="section-lead"></p>
+          </div>
+          <div id="board-grid" class="people-grid"></div>
+        </section>
+
+        <section id="excos" class="tab-panel" role="tabpanel" aria-labelledby="tab-excos" hidden>
+          <div class="section-header">
+            <span class="eyebrow">Executive Committee</span>
+            <h2 class="section-title">Driving Programmes &amp; Outreach</h2>
+            <p id="excos-intro" class="section-lead"></p>
+          </div>
+          <div id="excos-grid" class="people-grid"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/optimized/aag-logo.png" alt="Association of ABU Geoscientists emblem" width="52" height="52">
+            <div>
+              <strong>Association of ABU Geoscientists</strong>
+              <span>Bridging Industry, Alumni and the Department</span>
+            </div>
+          </div>
+          <p>Supporting the Department of Geology, Ahmadu Bello University, Zaria and mentoring emerging geoscientists across Nigeria and beyond.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About AAG</a></li>
+            <li><a href="projects.html">Projects &amp; Events</a></li>
+            <li><a href="impact.html">Our Impact</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="contact.html">Join / Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Connect</h3>
+          <div id="footer-socials" class="social-row">
+            <a class="social-icon" data-social="linkedin" href="contact.html" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a class="social-icon" data-social="xTwitter" href="contact.html" aria-label="X (Twitter)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a class="social-icon" data-social="instagram" href="contact.html" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a class="social-icon" href="contact.html" aria-label="Email AAG">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span id="footer-copy">© 2026 Association of ABU Geoscientists</span>
+        <span>Department of Geology, Ahmadu Bello University, Zaria</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
